@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff512f,100:f09819&height=200&section=header&text=ALGODAT%20Java&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Algoritma%20%26%20Struktur%20Data%20%7C%20Tugas%20Asistensi&descAlignY=60&descSize=18" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff512f,100:f09819&height=200&section=header&text=ALGODAT%20Java&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Algoritma%20dan%20Struktur%20Data%20%7C%20Tugas%20Asistensi&descAlignY=60&descSize=18" alt="header"/>
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F09819&center=true&vCenter=true&width=650&lines=Implementasi+Struktur+Data+%26+Algoritma+di+Java;Linked+List%2C+Stack%2C+Queue%2C+Tree%2C+%26+Graph;Sorting%2C+Searching%2C+Huffman%2C+%26+Infix-Postfix" alt="Typing SVG"/>
 
-<br/> 
+<br/>
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Topic](https://img.shields.io/badge/Materi-ALGODAT-blue?style=for-the-badge)
