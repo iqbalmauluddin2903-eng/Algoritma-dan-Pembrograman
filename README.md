@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F09819&center=true&vCenter=true&width=650&lines=Implementasi+Struktur+Data+%26+Algoritma+di+Java;Linked+List%2C+Stack%2C+Queue%2C+Tree%2C+%26+Graph;Sorting%2C+Searching%2C+Huffman%2C+%26+Infix-Postfix" alt="Typing SVG"/>
 
-<br/>
+<br/> 
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Topic](https://img.shields.io/badge/Materi-ALGODAT-blue?style=for-the-badge)
